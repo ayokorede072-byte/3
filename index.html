@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Supply Co. | Premium Lifestyle Essentials</title>
+
+    <!-- Tailwind CSS CDN for styling and responsiveness -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts for clean typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Custom smooth focus and subtle hover transition refinements */
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- ========================================== -->
+    <!-- HEADER & NAVIGATION SECTION               -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2">
+                    <span class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold text-xl shadow-md shadow-indigo-200">
+                        A
+                    </span>
+                    <span class="text-xl font-bold tracking-tight text-slate-900">AURA<span class="text-indigo-600">.</span></span>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                    <a href="#hero" class="hover:text-indigo-600 transition-colors">Home</a>
+                    <a href="#featured" class="hover:text-indigo-600 transition-colors">Featured</a>
+                    <a href="#products" class="hover:text-indigo-600 transition-colors">Products</a>
+                    <a href="#about" class="hover:text-indigo-600 transition-colors">About Us</a>
+                </nav>
+
+                <!-- Action Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#products" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-indigo-600 rounded-lg shadow-sm hover:bg-indigo-700 focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-all">
+                        Shop Collection
+                    </a>
+
+                    <!-- Mobile Menu Button (Toggleable via JS below) -->
+                    <button id="menu-btn" class="md:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none" aria-label="Toggle Navigation">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#hero" class="block px-3 py-2 rounded-md font-medium text-slate-700 hover:bg-slate-100">Home</a>
+            <a href="#featured" class="block px-3 py-2 rounded-md font-medium text-slate-700 hover:bg-slate-100">Featured</a>
+            <a href="#products" class="block px-3 py-2 rounded-md font-medium text-slate-700 hover:bg-slate-100">Products</a>
+            <a href="#about" class="block px-3 py-2 rounded-md font-medium text-slate-700 hover:bg-slate-100">About Us</a>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- HERO SECTION                              -->
+    <!-- ========================================== -->
+    <section id="hero" class="relative overflow-hidden bg-white py-12 lg:py-20 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <div class="space-y-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                        ⚡ Summer Collection 2026
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-900 leading-tight">
+                        Designed for your everyday aesthetic.
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0">
+                        Discover minimalist audio gear and workspace essentials crafted for performance, comfort, and timeless simplicity.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#products" class="px-6 py-3.5 bg-indigo-600 text-white font-semibold rounded-xl shadow-md hover:bg-indigo-700 transition-all text-center">
+                            Explore Products
+                        </a>
+                        <a href="#about" class="px-6 py-3.5 bg-slate-100 text-slate-700 font-semibold rounded-xl hover:bg-slate-200 transition-all text-center">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-4/3 rounded-2xl overflow-hidden shadow-2xl bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80" 
+                             alt="Premium Headphones Hero" 
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PRODUCT SECTION (4 CARDS GRID)             -->
+    <!-- ========================================== -->
+    <section id="products" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">Featured Gear</h2>
+            <p class="mt-3 text-slate-600">Handpicked essentials built to elevate your daily routine.</p>
+        </div>
+
+        <!-- Responsive Grid Layout: 1 col (mobile), 2 cols (tablet), 4 cols (desktop) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            
+            <!-- Product Card 1 -->
+            <article class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col shadow-sm">
+                <div class="aspect-square bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" 
+                         alt="Studio Wireless Headphones" 
+                         class="w-full h-full object-cover">
+                    <span class="absolute top-3 left-3 bg-slate-900 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">Best Seller</span>
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-900">Studio ANC Headphones</h3>
+                    <p class="mt-2 text-sm text-slate-600 flex-grow">Active noise cancellation with 40-hour battery life and spatial audio capability.</p>
+                    <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-bold text-slate-900">$249.00</span>
+                        <button class="px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product Card 2 -->
+            <article class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col shadow-sm">
+                <div class="aspect-square bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" 
+                         alt="Minimalist Minimal Watch" 
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-900">Aura Watch Series 3</h3>
+                    <p class="mt-2 text-sm text-slate-600 flex-grow">Sleek analog face paired with durable sapphire glass and an organic leather strap.</p>
+                    <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-bold text-slate-900">$185.00</span>
+                        <button class="px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product Card 3 -->
+            <article class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col shadow-sm">
+                <div class="aspect-square bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80" 
+                         alt="Pro Gaming Sneakers" 
+                         class="w-full h-full object-cover">
+                    <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">New</span>
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-900">Velocity Knit Runners</h3>
+                    <p class="mt-2 text-sm text-slate-600 flex-grow">Ultra-lightweight breathable weave engineered for all-day urban comfort.</p>
+                    <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-bold text-slate-900">$130.00</span>
+                        <button class="px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product Card 4 -->
+            <article class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col shadow-sm">
+                <div class="aspect-square bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" 
+                         alt="Hardcover Journal" 
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-900">Executive Hardcover Journal</h3>
+                    <p class="mt-2 text-sm text-slate-600 flex-grow">120gsm fountain-pen friendly lay-flat notebook bound in vegan leather.</p>
+                    <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-xl font-bold text-slate-900">$32.00</span>
+                        <button class="px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors">
+                            Shop Now
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER SECTION                             -->
+    <!-- ========================================== -->
+    <footer class="bg-slate-900 text-slate-400 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- Col 1: Brand Info -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-lg">
+                            A
+                        </span>
+                        <span class="text-lg font-bold text-white tracking-tight">AURA.</span>
+                    </div>
+                    <p class="text-sm">Modern lifestyle items crafted with sustainable care and premium materials.</p>
+                </div>
+
+                <!-- Col 2: Shop Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Shop</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#products" class="hover:text-white transition-colors">All Products</a></li>
+                        <li><a href="#featured" class="hover:text-white transition-colors">Featured Gear</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">New Releases</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Company Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Company</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Newsletter -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Stay Connected</h4>
+                    <p class="text-xs mb-3">Subscribe to receive exclusive offers and drops.</p>
+                    <form class="flex gap-2" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Enter your email" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                        <button type="submit" class="px-3 py-2 bg-indigo-600 text-white rounded-lg text-sm font-semibold hover:bg-indigo-500 transition-colors">
+                            Join
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="mt-12 pt-8 border-t border-slate-800 text-xs text-center sm:text-left flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Aura Supply Co. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition-colors">Twitter</a>
+                    <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-white transition-colors">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Toggle Script for Mobile Navigation -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
